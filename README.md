@@ -37,4 +37,4 @@ I've included a built-in AI to play against [cite: 7].
 * `Yahtzee Game Report.pdf`: The full project documentation and report [cite: 66].
 
 ---
-*Created by Nadeer Hajireen* [cite: 2]
+*Created by Nadhir Hajireen* [cite: 2]
